@@ -15,3 +15,32 @@ Analizar el rendimiento comercial y operativo de una plataforma de comercio elec
 Un conjunto de indicadores, consultas SQL, análisis exploratorio en Python y un dashboard interactivo en Power BI que permita apoyar la toma de decisiones empresariales.
 
 ---
+### Arquitectura del proyecto
+
+ecommerce_analytics/
+│
+├── data/
+│   ├── raw/
+│   │   ├── amazon_ecommerce_1M.csv
+│   │   ├── costos_variables.csv
+│   │   └── costos_fijos_mensuales.csv
+│   │
+│   ├── processed/
+│   │ 
+│   └── final/
+│
+├── notebooks/
+│   ├── analisis_inicial.ipynb
+│   ├── exploracion_costes.ipynb
+│   ├── exploracion_costos_fijos.ipynb
+│   └── exploracion.ipynb
+│
+├── src/
+│   ├── extract.py
+│   ├── load.py
+│   ├── main.py
+│   ├── transform.py
+│   └── utils.py
+│   
+├── README.md
+└── requirements.txt
