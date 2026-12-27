@@ -1,5 +1,5 @@
 import pandas as pd
 
-def extract_data():
-    df = pd.read_csv('../data/raw/amazon_ecommerce_1M.csv', encoding='utf-8', low_memory=False)
-    return df
+def extract_data(ruta):
+    datos = pd.read_csv(ruta, encoding="utf-8")
+    return datos    
