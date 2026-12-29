@@ -17,6 +17,7 @@ Un conjunto de indicadores, consultas SQL, análisis exploratorio en Python y un
 ---
 ### Arquitectura del proyecto
 
+```text
 ecommerce_analytics/
 │
 ├── data/
@@ -44,3 +45,4 @@ ecommerce_analytics/
 │   
 ├── README.md
 └── requirements.txt
+```
